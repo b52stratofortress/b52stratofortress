@@ -24,5 +24,5 @@
         </p>
         <hr>
     <div align="center">
-<img src="https://file.garden/ZzD4fVGDvi9XVNHt/8a41528b6f02c34120976aa7007e8fec-Photoroom__fliter--cherry-icecream__channel--red__mode--normal.png" width="300" align="center"><br>  
+<img src="https://file.garden/ZzD4fVGDvi9XVNHt/8a41528b6f02c34120976aa7007e8fec-Photoroom__fliter--cherry-icecream__channel--red__mode--normal.png" width="250" align="center"><br>  
     </div>
