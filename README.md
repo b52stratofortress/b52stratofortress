@@ -17,7 +17,7 @@
         <img src="https://file.garden/ZzD4fVGDvi9XVNHt/4bdf5406d6e8396d6a9e19aaadb927f5%2Cjpg-Picsart-BackgroundRemover__fliter--cherry-icecream__channel--red__mode--normal.png" width="140" align="left"><br>
         <p align="left">$\color{#c29f2d}\textsf{ℝ𝕆ℝ𝕐}$ $\color{#910c17}\textsf{HE/HIM}$ $\color{#d6ccbc}\textsf{NINETEEN}$</p>
         <hr>
-    <i>“ $\color{#c29f2d}\textsf{Veni}$, $\color{#d6ccbc}\textsf{Vidi}$, $\color{#910c17}\textsf{Vici}$. ”</i>
+    “ $\color{#c29f2d}\textsf{Veni}$, $\color{#d6ccbc}\textsf{Vidi}$, $\color{#910c17}\textsf{Vici}$. ”
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
           <!-- DROPDOWN LINK -->
