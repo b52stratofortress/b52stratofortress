@@ -20,7 +20,7 @@
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
 ＞ proship, radqueers and tcc go away <br>
-<p align="center">$\color{#c29f2d}\textsf{Veni, Vidi, Vici}$</p>
+<p align="center"> $\color{#910c17}\textsf{⋅───⊱}$ $\color{#c29f2d}\textsf{Veni, Vidi, Vici}$</p>
         </p>
         <hr>
     <div align="center">
