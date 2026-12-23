@@ -21,8 +21,7 @@
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
           <!-- DROPDOWN LINK -->
-＞ wip ugh <br>
-＞ <i> i dont actually support the legion fyi,,,</i>
+＞ proship, radqueers and tcc go away <br>
         </p>
         <hr>
 </tr>
