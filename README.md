@@ -20,7 +20,7 @@
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
 ＞ proship, radqueers and tcc go away <br>
-              <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=100&size=17&pause=1000&color=C29F2D&width=435&height=23&lines=Veni%2C+Vidi%2C+Vici" alt="Typing SVG" / align="right"></a>
+              <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=100&size=17&pause=1000&color=C29F2D&width=435&height=23&lines=Veni%2C+Vidi%2C+Vici" alt="Typing SVG" / ></a>
         </p>
         <hr>
     <div align="center">
