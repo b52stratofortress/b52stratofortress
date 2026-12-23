@@ -17,6 +17,7 @@
         <img src="https://file.garden/ZzD4fVGDvi9XVNHt/4bdf5406d6e8396d6a9e19aaadb927f5%2Cjpg-Picsart-BackgroundRemover__fliter--cherry-icecream__channel--red__mode--normal.png" width="140" align="left"><br>
         <p align="left">$\color{#c29f2d}\textsf{ℝ𝕆ℝ𝕐}$ $\color{#910c17}\textsf{HE/HIM}$ $\color{#d6ccbc}\textsf{NINETEEN}$</p>
         <hr>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=100&size=17&pause=1000&color=C29F2D&width=435&height=23&lines=Veni%2C+Vidi%2C+Vici" alt="Typing SVG" / align="right"></a>
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
           <!-- DROPDOWN LINK -->
