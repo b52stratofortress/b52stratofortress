@@ -15,9 +15,9 @@
         <!-- VIEWS BADGE -->
     <img src="https://file.garden/ZzD4fVGDvi9XVNHt/stamp(3).png"><img src="https://file.garden/ZzD4fVGDvi9XVNHt/laniusstamp2.png"><img src="https://file.garden/ZzD4fVGDvi9XVNHt/laniusstamp(2).png"><br>
         <img src="https://file.garden/ZzD4fVGDvi9XVNHt/4bdf5406d6e8396d6a9e19aaadb927f5%2Cjpg-Picsart-BackgroundRemover__fliter--cherry-icecream__channel--red__mode--normal.png" width="140" align="left"><br>
-        <p align="left">$\color{#c29f2d}\textsf{RORY}$ $\color{#910c17}\textsf{HE/HIM}$ NINETEEN</p>
+        <p align="left">$\color{#c29f2d}\textsf{ℝ𝕆ℝ𝕐}$ $\color{#910c17}\textsf{HE/HIM}$ $\color{#d6ccbc}\textsf{NINETEEN}$</p>
         <hr>
-    <i>“ Veni, Vidi, Vici. ”</i>
+    <i>“ $\color{#c29f2d}\textsf{Veni}$, $\color{#d6ccbc}\textsf{Vidi}$, $\color{#910c17}\textsf{Vici}$. ”</i>
         <p align="left"> ＞ fine w c+h, w2i, minors iwec
           <br>
           <!-- DROPDOWN LINK -->
