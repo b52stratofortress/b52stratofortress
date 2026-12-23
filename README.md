@@ -1,2 +1,29 @@
-<img width="1920" height="1080" alt="image" src="https://i.pinimg.com/736x/fe/aa/d4/feaad4a313d4b05cbd8aef5e555238d5.jpg" align="center"><br>
+<!-- if you want to switch the boxes around just change the alignments from left to right ad vice versa -->
 
+<div>
+<!-- LEFT IMAGE -->
+  <img src="https://file.garden/ZzD4fVGDvi9XVNHt/c84f3ee2156b6ac60a1b17d6f03cecf2-Photoroom__fliter--cherry-icecream__channel--red__mode--normal(1).png" align="left" width="450">
+<!-- LEFT IMAGE -->
+  
+<!-- RIGHT BOX -->
+  <table border="0" align="right">
+    <tr align="center"></tr>
+        <!-- VIEWS BADGE 
+        In the link, replace YOU_USERNAME with your username to get the correct amount of views.
+        -->
+<br>
+        <!-- VIEWS BADGE -->
+    <img src="https://file.garden/ZzD4fVGDvi9XVNHt/stamp(3).png"><img src="https://file.garden/ZzD4fVGDvi9XVNHt/laniusstamp2.png"><img src="https://file.garden/ZzD4fVGDvi9XVNHt/laniusstamp(2).png"><br>
+        <img src="https://file.garden/ZzD4fVGDvi9XVNHt/4bdf5406d6e8396d6a9e19aaadb927f5%2Cjpg-Picsart-BackgroundRemover__fliter--cherry-icecream__channel--red__mode--normal.png" width="140" align="left"><br>
+        <p align="left">$\color{#c29f2d}\textsf{RORY}$ $\color{#910c17}\textsf{HE/HIM}$ NINETEEN</p>
+        <hr>
+    <i>“ Veni, Vidi, Vici. ”</i>
+        <p align="left"> ＞ fine w c+h, w2i, minors iwec
+          <br>
+          <!-- DROPDOWN LINK -->
+＞ wip ugh <br>
+＞ <i> i dont actually support the legion fyi,,,</i>
+        </p>
+        <hr>
+</tr>
+  </table>
